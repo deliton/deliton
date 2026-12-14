@@ -18,7 +18,7 @@
 
 ## Hi there 👋
 
-I'm Deliton Junior, a full-stack web and app developer. I used to be a pirate captain, but now I'm living the Wano arc.
+I'm Deliton Junior, a full-stack web and app developer. I used to be a pirate captain, working remotely from my sailboat with satellite internet while visiting many countries via the ocean, but now I'm building roots in the land of the rising sun 🇯🇵.
 
 I like to build cool stuff and solve real-world problems. I hope that someday I'll be able to do something meaningful and help the world for the better.
 
@@ -26,7 +26,7 @@ I like to build cool stuff and solve real-world problems. I hope that someday I'
 
 ## Quick facts
 
-- 📖 Currently learning DL, ML Ops, Go and data science algorithms
+- 📖 Currently learning Systems Engineering, Video Making and Photography
 - 🌟 Fields I like the most: web 🖥, mobile 📱 and machine learning 🤖
 - 🎮 I started programming when I was 10, making mods for my private Tibia server (OTServer)
 - 🦖 I strongly support the open source movement
