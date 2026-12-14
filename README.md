@@ -2,7 +2,7 @@
 
 <img width="100%" alt="Deliton Junior" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,55:7a0c0c,100:c1121f&text=Deliton%20Junior&fontColor=f8f0e3&fontSize=64&fontAlignY=36&desc=Former%20pirate%20captain%20%C2%B7%20Now%20living%20the%20Wano%20arc%20&descSize=18&descAlignY=58&animation=fadeIn" />
 
-<img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=E63946&center=true&vCenter=true&width=640&height=50&lines=Former%20pirate%20captain;Now%20living%20the%20Wano%20arc%20in%20Japan;%E5%85%83%E3%83%BB%E6%B5%B7%E8%B3%8A%E8%88%B9%E9%95%B7%E3%80%81%E7%8F%BE%E5%9C%A8%E3%81%AF%E3%80%8C%E3%83%AF%E3%83%8E%E5%9B%BD%E7%B7%A8%E3%80%8D;Full-stack%20web%20%26%20app%20developer" />
+<img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=E63946&center=true&vCenter=true&width=640&height=50&lines=Former%20pirate%20captain;Now%20living%20the%20Wano%20arc;%E5%85%83%E3%83%BB%E6%B5%B7%E8%B3%8A%E8%88%B9%E9%95%B7%E3%80%81%E7%8F%BE%E5%9C%A8%E3%81%AF%E3%80%8C%E3%83%AF%E3%83%8E%E5%9B%BD%E7%B7%A8%E3%80%8D;Full-stack%20web%20%26%20app%20developer" />
 
 <p>
 <a href="mailto:deliton.m@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=e63946" /></a>
